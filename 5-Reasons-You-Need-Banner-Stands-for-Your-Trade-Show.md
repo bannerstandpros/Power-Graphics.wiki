@@ -20,5 +20,5 @@ Marketing professionals prefer banner stands because they offer value for money.
 
 If you want to get your message across quickly and to a wider audience, the best way to do this is with banner stands. 
 
-**Author Bio: **The Author writes regularly about the event industry, helping people create effective [banner stands for trade shows](https://www.tradeshowdisplaypros.com/). 
+**Author Bio:**The Author writes regularly about the event industry, helping people create effective [banner stands for trade shows](https://www.tradeshowdisplaypros.com/). 
 
